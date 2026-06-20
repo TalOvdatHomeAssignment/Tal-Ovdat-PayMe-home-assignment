@@ -1,0 +1,6 @@
+﻿.env
+__pycache__/
+*.pyc
+whatsapp.txt
+categorized.json
+stats.json
